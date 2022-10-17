@@ -2,8 +2,6 @@
 
 [Purpose and content](Purpose-and-content)
 
-[Wiki contents](Wiki-contents)
-
 
 # Project management
 
