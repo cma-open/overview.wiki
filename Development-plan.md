@@ -7,10 +7,22 @@ Next stages of development (overview and reminder)
 
 ## Current focus - priority work
 
-- work will focus initially on cmatools such that the repo will contain command lines tools as well as library functions
+- working software in "simple" repo with tests, versions, workflows
+- "simple" running and ready before re-starting work again on the older repos 
+
+- work will then focus on cmatools such that the repo will contain command lines tools as well as library functions
 - a range of tests will be developed
 - only once cmatools repository has reached a well developed state will work move to restart work on the cmascience repo
 - several of the command line tools will then be moved from cmatools to cmascience repository 
+
+## simple repo
+
+- [ ] Create new repo
+- [ ] Add setup and package structure
+- [ ] Add environment via conda
+- [ ] Add config
+- [ ] Adds tests
+- [ ] Update wiki
 
 
 ## cmatools repo
