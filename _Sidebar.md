@@ -7,7 +7,7 @@
 
 [Development plan](Development-plan)
 
-[Software requirements](Software-requirements)
+[Software requirements (generic)](Software-requirements-(generic))
 
 [System architecture](System-architecture)
 
