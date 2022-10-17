@@ -18,7 +18,7 @@ Next stages of development (overview and reminder)
 ## simple repo
 
 - [x] Create new repo
-- [] Add setup and package structure
+- [ ] Add setup and package structure
 - [ ] Add environment via conda
 - [ ] Add config
 - [ ] Adds tests
