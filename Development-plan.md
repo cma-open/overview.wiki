@@ -73,3 +73,15 @@ The next stage is to link the two repos more closely and begin moving any common
 - [ ] Link to source and use cmatools package 
 - [ ] Add placeholder dirs to cover key data types
 - [ ] Deliver initial examples for netcdf
+
+
+---
+
+## Recent completed work (as a reminder) then archive after 2 months
+
+- [ ] 
+- [ ]
+
+
+
+
