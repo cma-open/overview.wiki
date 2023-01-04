@@ -2,7 +2,7 @@ Next stages of development (overview and reminder)
 
 - Create new issues to deliver these, as required
 - Ensure each element of work selected as an issue can be achieved in less than a day
-- All listed via the main cma-open-training project board
+- All listed via the main cma-open-training project board (https://github.com/orgs/cma-open/projects/1)
 
 
 ## Current focus - priority work
