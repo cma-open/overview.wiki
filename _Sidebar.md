@@ -8,3 +8,5 @@
 [Development plan](Development-plan)
 
 [Software requirements (generic)](Software-requirements-(generic))
+
+[Agile methods](Agile-methods)
