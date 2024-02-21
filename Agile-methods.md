@@ -8,6 +8,7 @@ Some features in use include:
         - fibonacci numbers:  0, 1, 2, 3, 5, 8, 13, 21… 
     
 ![image](https://github.com/cma-open/overview/assets/30663163/01050580-a99f-415d-87c8-731a9e97fa33)
+
 source: https://www.scrum.org/resources/blog/practical-fibonacci-beginners-guide-relative-sizing
 
 
