@@ -3,7 +3,7 @@ The example training repos facilitate Agile software development methods
 Some features in use include:
 
 - Story points and hours estimation per user
-    - If known use houres
+    - If known use hours, 1, 3, 7, 10, 14, 17, 21  (low, then to nearest half day)
     - If unknown, use estimates of complexity, uncertainty and effort, as story points
         - fibonacci numbers:  0, 1, 2, 3, 5, 8, 13, 21… 
     
